@@ -34,7 +34,7 @@ It measures the share of questions about what happened inside 9 Python execution
 
 The run of 2026-11-27: N = 108 runs (9 tasks x 4 arms x 3 runs), model claude-opus-5-5. Mean score, with its 95% bootstrap interval: none 0.71 (0.59 to 0.83), raw 0.87 (0.79 to 0.95), ormaos 0.93 (0.88 to 0.97), ormaos-values 0.95 (0.90 to 0.99). [ormaos.com/benchmarks](https://ormaos.com/benchmarks/)
 
-Of the 213 answers of each arm, right, null and wrong (null: the agent wrote null, which its task asks for an answer it cannot find out): none 153, 60, 0; raw 186, 27, 0; ormaos 198, 14, 1; ormaos-values 202, 11, 0. The report, with its limits: [`report.md`](https://github.com/ormaos/ormaos-examples/blob/main/agent-bench/knows2/results/20261127-165801/report.md).
+Of the 213 answers of each arm, right, null and wrong (null: the task told every agent to "give null for an answer you cannot find out"): none 153, 60, 0; raw 186, 27, 0; ormaos 198, 14, 1; ormaos-values 202, 11, 0. The report, with its limits: [`report.md`](https://github.com/ormaos/ormaos-examples/blob/main/agent-bench/knows2/results/20261127-165801/report.md).
 
 ## Repositories
 
