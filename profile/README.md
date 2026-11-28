@@ -32,9 +32,9 @@ python3 -m venv .venv && .venv/bin/pip install git+https://github.com/ormaos/orm
 
 It measures the share of questions about what happened inside 9 Python executions that a Claude agent answered right: with nothing but the folder the execution left (none), with a raw VizTracer trace of it (raw), with an Ormaos recording of it (ormaos), or with an Ormaos recording that also has values (ormaos-values).
 
-The run of 2026-11-27: N = 108 runs (9 tasks x 4 arms x 3 runs), model claude-opus-5-5. Mean score, with its 95% bootstrap interval: none 0.71 (0.59 to 0.83), raw 0.87 (0.79 to 0.95), ormaos 0.93 (0.88 to 0.97), ormaos-values 0.95 (0.90 to 0.99). [ormaos.com/benchmarks](https://ormaos.com/benchmarks/)
+The run of 2026-11-28, in a controlled environment (a new container per run, network limited to the model's host): N = 108 runs (9 tasks x 4 arms x 3 runs), Claude Code 2.1.322, model claude-opus-5-5. Mean score, with its 95% bootstrap interval: none 0.68 (0.54 to 0.82), raw 0.87 (0.79 to 0.95), ormaos 0.95 (0.90 to 0.99), ormaos-values 0.95 (0.90 to 0.99). [ormaos.com/benchmarks](https://ormaos.com/benchmarks/)
 
-Of the 213 answers of each arm, right, null and wrong (null: the task told every agent to "give null for an answer you cannot find out"): none 153, 60, 0; raw 186, 27, 0; ormaos 198, 14, 1; ormaos-values 202, 11, 0. The report, with its limits: [`report.md`](https://github.com/ormaos/ormaos-examples/blob/main/agent-bench/knows2/results/20261127-165801/report.md).
+Of the 213 answers of each arm, right, null and wrong (null: the task told every agent to "give null for an answer you cannot find out"): none 147, 66, 0; raw 186, 27, 0; ormaos 202, 10, 1; ormaos-values 202, 11, 0. The report, with its limits: [`report.md`](https://github.com/ormaos/ormaos-examples/blob/main/agent-bench/harness/results/knows2/claude-code-claude-opus-5-5/20261128-122641/report.md).
 
 ## Repositories
 
