@@ -36,6 +36,8 @@ The run of 2026-11-28, in a controlled environment (a new container per run, net
 
 Of the 213 answers of each arm, right, null and wrong (null: the task told every agent to "give null for an answer you cannot find out"): none 147, 66, 0; raw 186, 27, 0; ormaos 202, 10, 1; ormaos-values 202, 11, 0. The report, with its limits: [`report.md`](https://github.com/ormaos/ormaos-examples/blob/main/agent-bench/harness/results/knows2/claude-code-claude-opus-5-5/20261128-122641/report.md).
 
+claude-sonnet-5-5 with an Ormaos recording (`ormaos`), claude-opus-5-5 with static context (`none`) — right answers: 202 of 213, against 147 of 213; mean score: 0.95 (0.90 to 0.99), against 0.68 (0.54 to 0.82), the two 95% intervals do not overlap; cost of the 27 runs: $1.76, against $2.59 for 27 ([ormaos.com/benchmarks](https://ormaos.com/benchmarks/)).
+
 ## Repositories
 
 | Repository | What it is |
