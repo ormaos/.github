@@ -58,7 +58,7 @@ claude-sonnet-5-5 with an Ormaos recording (`ormaos`), claude-opus-5-5 with stat
 
 - A package on PyPI. Install from GitHub.
 - A stable recording format. Today's is `provisional-0`.
-- Windows and macOS: tested on Linux only.
+- Windows: not tested. Tested on Linux and macOS, in CI.
 
 ## License
 
